@@ -1,0 +1,60 @@
+.starwars-people {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    .filter-nav {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        flex: 0 0 100%;
+        justify-content: center;
+        align-items: center;
+
+        a {
+            text-decoration: none;
+            flex: 0 0 auto;
+            display: block;
+            margin: 0 10px;
+        }
+    }
+
+    .card {
+        color: #1b1b1b;
+        border: 3px solid gold;
+        border-radius: 5%;
+        flex: 0 0 calc(33.333% - 33px);
+        max-width: calc(33.333% - 33px);
+
+        &__title {
+            font-size: 22px;
+            font-weight: bold;
+            margin: 0;
+            background-color: gold;
+            padding: 10px;
+        }
+
+        &__body {
+            display: flex;
+            width: 100%;
+            flex-wrap: wrap;
+            padding: 10px;
+
+            span {
+                padding: 0 5px;
+                font-size: 14px;
+
+                &::after {
+                    content: '-';
+                    position: relative;
+                    right: -4.5px;
+                }
+
+                &:last-child::after {
+                    display: none;
+                }
+            }
+        }
+    }
+}

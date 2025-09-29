@@ -1,0 +1,22 @@
+# Application
+
+# Logs
+*.log
+
+# Dotenv
+.env
+.env.*
+!.env.example
+
+# Composer
+/vendor
+
+# WP-CLI
+wp-cli.local.yml
+
+# Other
+.DS_Store
+.idea
+
+node_modules
+
